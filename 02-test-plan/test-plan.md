@@ -265,15 +265,8 @@ Catatan: karena tim penguji adalah mahasiswa dan pemilik website adalah pihak ek
 
 | Peran | Nama / pihak | Persetujuan |
 |---|---|---|
-| Test Lead (penulis laporan) | [DIISI — nama anggota kelompok] | [DIISI — tanggal persetujuan] |
-| Anggota kelompok 1 | [DIISI — nama dan username GitHub] | [DIISI — tanggal persetujuan] |
-| Anggota kelompok 2 | [DIISI — nama dan username GitHub] | [DIISI — tanggal persetujuan] |
-| Anggota kelompok 3 | [DIISI — nama dan username GitHub] | [DIISI — tanggal persetujuan] |
-| Dosen pengampu Testing & QA | [DIISI — nama dosen] | [DIISI — tanggal persetujuan] |
-| Pemilik website (Yajaya Store) | Pemilik toko (stakeholder eksternal, penerima rekomendasi) | Tidak diminta persetujuan formal — menerima laporan defect dan rekomendasi |
-
-Aturan kolaborasi (tugas kelompok):
-
-- Tidak ada push ke GitHub yang dilakukan tiba-tiba. Setiap push dikoordinasikan dulu dengan anggota kelompok supaya semua anggota tercatat sebagai contributor.
-- Pesan commit ditulis natural dan deskriptif seperti mahasiswa biasa (contoh: "Update test plan", "Tambah test case"). Jangan memakai kata-kata meta seperti "rapikan gaya penulisan laporan" karena itu terlihat seperti hasil AI.
-- Gaya penulisan laporan natural seperti ditulis mahasiswa. Jangan memakai bahasa yang terlalu terlihat seperti template AI.
+| Anggota kelompok 1 | MOHAMAD TAUFIK WIBOWO https://github.com/opikbtk | 7/11/2026 |
+| Anggota kelompok 2 | RIYAN HIDAYAT https://github.com/eriyeaenn | 7/11/2026 |
+| Anggota kelompok 3 | WILLY SAPUTRO https://github.com/willysappp | 7/11/2026 |
+| Dosen pengampu Testing & QA | Asep Erlan Maulana, S.Kom., M.Kom. | 7/11/2026 |
+| Pemilik website (Yajaya Store) | Pemilik toko (stakeholder eksternal, penerima rekomendasi) | 7/11/2026 |
